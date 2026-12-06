@@ -67,6 +67,8 @@ Jeong-Kweon Seo
 
 [1] A Spectrally Motivated Multi-Level Pretraining Method for Artificial Neural Networks to Solve Elliptic Boundary Value Problems
 
+Jeong-Kweon Seo
+
 *
 
 *******************************************************************************
