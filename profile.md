@@ -97,7 +97,7 @@ Jeong-Kweon Seo, Gang-Joon Yoon
 
 [1] Clinical Feasibility of Motor Hotspot Localization Based on Electroencephalography Using Convolutional Neural Network in Stroke
 
-(accepted on 28 August 2025), Journal of NeuroEngineering and Rehabilitation (SCIE)
+26 September 2025, Journal of NeuroEngineering and Rehabilitation (SCIE)
 
 Ga-Young Choi, Jeong-Kweon Seo, Kyoung Tae Kim, Won Kee Chang, Sung Whan Yoon, Nam-Jong Paik, Won-Seok Kim, Han-Jeong Hwang
 
