@@ -67,6 +67,8 @@ Jeong-Kweon Seo
 
 [1] A Spectrally Motivated Multi-Level Pretraining Method for Artificial Neural Networks to Solve Elliptic Boundary Value Problems
 
+Journal of Computational Physics (SCIE)
+
 Jeong-Kweon Seo 
 
 *
@@ -77,11 +79,13 @@ Jeong-Kweon Seo
  
 ## Manuscripts accepted
 
-[1] Clinical Feasibility of Motor Hotspot Localization Based on Electroencephalography Using Convolutional Neural Network in Stroke
+[1] 다중격자 영역에서 타원형 경계값 편미분방정식을 위한 드롭아웃 기반 사전학습 기법과 신경망의 관성
 
-(accepted on 28 August 2025), Journal of NeuroEngineering and Rehabilitation (SCIE)
+(accepted on 27 November 2026), 제28회 전자정보통신 학술대회 (The 28th Conference on Electronics & Information Communications: CEIC 2026)
 
-Ga-Young Choi, Jeong-Kweon Seo, Kyoung Tae Kim, Won Kee Chang, Sung Whan Yoon, Nam-Jong Paik, Won-Seok Kim, Han-Jeong Hwang
+(Awarded the Outstanding Paper Award)
+
+Jeong-Kweon Seo, Gang-Joon Yoon
 
 *
 
@@ -91,7 +95,15 @@ Ga-Young Choi, Jeong-Kweon Seo, Kyoung Tae Kim, Won Kee Chang, Sung Whan Yoon, N
 
 ## Publications
 
-[1] A reduced-form multigrid approach for ANN equivalent to classic multigrid expansion
+[1] Clinical Feasibility of Motor Hotspot Localization Based on Electroencephalography Using Convolutional Neural Network in Stroke
+
+(accepted on 28 August 2025), Journal of NeuroEngineering and Rehabilitation (SCIE)
+
+Ga-Young Choi, Jeong-Kweon Seo, Kyoung Tae Kim, Won Kee Chang, Sung Whan Yoon, Nam-Jong Paik, Won-Seok Kim, Han-Jeong Hwang
+
+*
+
+[2] A reduced-form multigrid approach for ANN equivalent to classic multigrid expansion
 
 19 August 2024, Neural Computing and Applications (SCIE)
 
@@ -99,7 +111,7 @@ Jeong-Kweon Seo
 
 *
 
-[2] Motor Hotspot Localization Based on Electroencephalography Using Convolutional Neural Network in Patients with Stroke
+[3] Motor Hotspot Localization Based on Electroencephalography Using Convolutional Neural Network in Patients with Stroke
 
 11 March 2024, BioRxiv (Preprint), doi: https://doi.org/10.1101/2024.03.06.583618
 
@@ -107,7 +119,7 @@ Ga-Young Choi, Jeong-Kweon Seo, Kyoung Tae Kim, Won Kee Chang, Nam-Jong Paik, Wo
 
 *
 
-[3] A reduced order modeling using the frequency-domain method for parabolic partial differential equations
+[4] A reduced order modeling using the frequency-domain method for parabolic partial differential equations
 
 25 April 2023, AIMS Mathematics (SCIE)
 
@@ -115,7 +127,7 @@ Jeong-Kweon Seo, Byeong-Chun Shin
 
 *
 
-[4] A Pretraining Domain Decomposition Method Using Artificial Neural Networks To Solve Elliptic PDE Boundary Value Problems
+[5] A Pretraining Domain Decomposition Method Using Artificial Neural Networks To Solve Elliptic PDE Boundary Value Problems
 
 17 August 2022, Scientific Reports (SCIE) 
 
@@ -123,7 +135,7 @@ Jeong-Kweon Seo
 
 *
 
-[5] Reduced order modeling of the elliptic systems of the frequency-domain method and its error estimation
+[6] Reduced order modeling of the elliptic systems of the frequency-domain method and its error estimation
 
 07 June 2022, Numerical Heat Transfer Part B: Fundamentals (SCIE) 
 
@@ -131,7 +143,7 @@ Jeong-Kweon Seo
 
 *
 
-[6] A cognitive sample consensus method for the stitching of drone-based aerial images supported by generative adversarial network for the false positive reduction
+[7] A cognitive sample consensus method for the stitching of drone-based aerial images supported by generative adversarial network for the false positive reduction
 
 23 March 2022, Sensors (SCIE)
 
@@ -139,7 +151,7 @@ Jeong-Kweon Seo
 
 *
 
-[7] A Posteriori Outlier Rejection Approach Owing to the Well-ordering Property of a Sample Consensus Method for the Stitching of Drone-based Thermal Aerial Images
+[8] A Posteriori Outlier Rejection Approach Owing to the Well-ordering Property of a Sample Consensus Method for the Stitching of Drone-based Thermal Aerial Images
 
 February 2021, Journal of Imaging Science and Technology (SCIE)
 
@@ -147,7 +159,7 @@ Byeong-Chun Shin, Jeong-Kweon Seo
 
 *
 
-[8] Experimental Optimal Choice Of Initial Candidate Inliers Of The Feature Pairs With Well-Ordering Property For The Sample Consensus Method In The Stitching Of Drone-based Aerial Images
+[9] Experimental Optimal Choice Of Initial Candidate Inliers Of The Feature Pairs With Well-Ordering Property For The Sample Consensus Method In The Stitching Of Drone-based Aerial Images
 
 April 2020, KSII Transactions on Internet and Information Systems (SCIE)
 
@@ -155,7 +167,7 @@ Byeong-Chun Shin, Jeong-Kweon Seo
  
 *
 
-[9] Termite population size estimation based on termite tunnel patterns using a convolutional neural network
+[10] Termite population size estimation based on termite tunnel patterns using a convolutional neural network
 
 June 2019, Mathematical Biosciences (SCIE)
 
@@ -163,7 +175,7 @@ Jeong-Kweon Seo, Seongbok Baik, Sang-Hee Lee
 
 *
 
-[10] Simulating the architecture of a termite incipient nest using a convolutional neural network
+[11] Simulating the architecture of a termite incipient nest using a convolutional neural network
 
 February 2018, Ecological Informatics (SCIE)
 
@@ -171,7 +183,7 @@ Jeong-Kweon Seo, Seongbok Baik, Sang-Hee Lee
 
 *
 
-[11] Differentiation of the Follicular Neoplasm on the Gray-Scale US by Image Selection Subsampling along with the Marginal Outline Using Convolutional Neural Network
+[12] Differentiation of the Follicular Neoplasm on the Gray-Scale US by Image Selection Subsampling along with the Marginal Outline Using Convolutional Neural Network
 
 December 2017, BioMed Research International (SCIE)
 
@@ -179,7 +191,7 @@ Jeong-Kweon Seo, Young Jae Kim, Kwanggi Kim, [...], Jin Young Kwak
 
 *
 
-[12] 컴퓨터도움진단(Computer-Aided Diagnosis) 기술과 인공지능(AI)
+[13] 컴퓨터도움진단(Computer-Aided Diagnosis) 기술과 인공지능(AI)
 
 Aug 2017, (URL) http://www.dbpia.co.kr/Article/NODE07222610 (The Korean Institute of Electrical Engineers)
 
@@ -187,7 +199,7 @@ Aug 2017, (URL) http://www.dbpia.co.kr/Article/NODE07222610 (The Korean Institut
 
 *
 
-[13] LEAST-SQUARES SPECTRAL COLLOCATION PARALLEL METHODS FOR PARABOLIC PROBLEMS
+[14] LEAST-SQUARES SPECTRAL COLLOCATION PARALLEL METHODS FOR PARABOLIC PROBLEMS
 
 September 2015, DOI: 10.5831/HMJ.2015.37.3.299 (KCI)
 
@@ -195,7 +207,7 @@ Jeong-Kweon Seo, BYEONG-CHUN SHIN
 
 *
 
-[14] NUMERICAL SOLUTIONS OF BURGERS EQUATION BY REDUCED-ORDER MODELING BASED ON PSEUDO-SPECTRAL COLLOCATION METHOD
+[15] NUMERICAL SOLUTIONS OF BURGERS EQUATION BY REDUCED-ORDER MODELING BASED ON PSEUDO-SPECTRAL COLLOCATION METHOD
 
 June 2015, DOI: 10.12941/jksiam.2015.19.123 (KCI)
 
@@ -203,7 +215,7 @@ Jeong-Kweon Seo, BYEONG-CHUN SHIN
 
 *
 
-[15] Reduced Order Medeling With Pseudospectral Element Method On Burgers' Equation
+[16] Reduced Order Medeling With Pseudospectral Element Method On Burgers' Equation
 
 [Proceeding]
 
@@ -213,7 +225,7 @@ Jeong-Kweon Seo, Byeong-Chun SHIN
 
 *
 
-[16] Estimation of termite population size using convolution neural network
+[17] Estimation of termite population size using convolution neural network
 
 [Proceeding]
 
