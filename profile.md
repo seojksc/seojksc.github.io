@@ -79,7 +79,7 @@ Jeong-Kweon Seo
  
 ## Manuscripts accepted
 
-[1] 다중격자 영역에서 타원형 경계값 편미분방정식을 위한 드롭아웃 기반 사전학습 기법과 신경망의 관성
+[1] 다중격자 영역에서 타원형 경계값 편미분방정식을 위한 드롭아웃 기반 사전학습 기법과 신경망의 관성(Neural Networks' Inertia in Dropout-based Pretraining Method for Elliptic Boundary Value PDEs on Multigrid Domains)
 
 (accepted on 27 November 2026), 제28회 전자정보통신 학술대회 (The 28th Conference on Electronics & Information Communications: CEIC 2026)
 
